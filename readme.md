@@ -5,9 +5,9 @@ Running LLMs in Go (Golang)
 
 # Demo
 
-## Upload qwen model
+## Download qwen model
 ```sh
-make upload
+make download
 ```
 
 ## Run 
