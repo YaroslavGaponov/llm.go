@@ -1,0 +1,11 @@
+services:
+  llmgo:
+    build:
+      context: ./
+      dockerfile: dockerfile
+    environment:
+      MAX_NEW_TOKENS: 50
+    ports:
+      - "7878:7878"
+    volumes:
+      - ./model:/app/model
