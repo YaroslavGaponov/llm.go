@@ -292,7 +292,7 @@ func (e *Inference) NextToken(tokens []int) (int, error) {
 	logger.Log.Debug().Msg("top list for next tokens:")
 	for _, c := range topTokens(logits, 10) {
 		decoded, _ := e.tokenizer.Decode([]int{c.ID})
-		logger.Log.Debug().Msgf("id=%d score=%f text=%q\n", c.ID, c.Score, decoded)
+		logger.Log.Debug().Msgf("id=%d score=%f text=%q", c.ID, c.Score, decoded)
 	}
 
 	return argmax(logits), nil
@@ -982,7 +982,7 @@ func (e *Inference) Generate(
 		}
 
 		logger.Log.Debug().Msgf(
-			"step=%d token=%d text=%q eos=%d\n",
+			"step=%d token=%d text=%q eos=%d",
 			i,
 			token,
 			decoded,
